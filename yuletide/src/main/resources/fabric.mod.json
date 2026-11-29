@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "yuletide",
+  "version": "${version}",
+  "name": "Yuletide",
+  "description": "A Christmas makeover for Minecraft: festive title screen, falling snow and a holiday HUD with a countdown to December 25th.",
+  "authors": ["You"],
+  "license": "MIT",
+  "icon": "assets/yuletide/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.yuletide.YuletideClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
